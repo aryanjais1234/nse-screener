@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+requests>=2.31
+yfinance>=0.2.40
+streamlit>=1.36
+streamlit-autorefresh>=1.0.1
+python-dotenv>=1.0
+
+# Optional broker SDKs (only if PROVIDER=kite etc.)
+# kiteconnect>=5.0
